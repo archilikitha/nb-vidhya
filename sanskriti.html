@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanskriti University | Educonnect</title>
+
+   <style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(
+            rgba(255,255,255,0.75),
+            rgba(255,255,255,0.75)
+        ), url("background1.jpeg") center / cover no-repeat fixed;
+        color: #241B3D;
+    }
+
+    header {
+        background: linear-gradient(
+            135deg, #7255E9, #324FCB
+        );
+        color: white;
+        padding: 35px;
+        text-align: center;
+    }
+
+    section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 35px 8%;
+    }
+
+    .info {
+        background: white;
+        padding: 25px;
+        border-radius: 20px;
+        border-left: 6px solid #7255E9;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        transition: 0.3s;
+    }
+
+    .info:hover {
+        transform: translateY(-5px);
+    }
+
+    h2 {
+        color: #7255E9;
+    }
+
+    .info:nth-child(even) {
+        background: #E8F0FF;
+        border-left-color: #324FCB;
+    }
+
+    @media (max-width: 600px) {
+        section {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sanskriti University</h1>
+    <p>Explore Your Future With Educonnect</p>
+</header>
+
+<section>
+        <a href="sanskriti-about.html"
+   style="text-decoration:none; color:inherit;">
+    <div class="info">
+        <h2>📖 About University</h2>
+        <p>Click to explore university details →</p>
+    </div>
+</a>
+   <a href="sanskriti-courses.html"
+   style="text-decoration:none; color:inherit;">
+    <div class="info">
+        <h2>🎓 Courses</h2>
+        <p>Click to explore courses →</p>
+    </div>
+</a>
+     <a href="sanskriti-facilities.html"
+     style="text-decoration:none; color:inherit;">
+    <div class="info">
+        <h2>🏫 Facilities</h2>
+        <p>Click to explore facilities →</p>
+    </div>
+</a>
+     <a href="sanskriti-placements.html"
+     style="text-decoration:none; color:inherit;">
+    <div class="info">
+       <h2>🎯 Placements</h2>
+        <p>Click to explore university placements →</p>
+    </div>
+</a>
+<a href="sanskriti-contacts.html"
+     style="text-decoration:none; color:inherit;">
+       <div class="info">
+        <h2>📞 Contacts</h2>
+        <p>Click to explore Contacts →</p>
+      </div>
+  </a>
+  <a href="sanskriti-fees.html"
+   style="text-decoration:none; color:inherit;">
+    <div class="info">
+        <h2>💰 Fee Structure</h2>
+        <p>Click to explore course and hostel fees →</p>
+    </div>
+</a>
+   <a href="sanskriti-packages.html"
+   style="text-decoration:none; color:inherit;">
+    <div class="info">
+        <h2>📈 Packages</h2>
+        <p>Click to explore course packages →</p>
+    </div>
+</a>
+</section>
+
+</body>
+</html>
