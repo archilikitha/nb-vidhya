@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Facilities | Sandip University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #324fcb);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(45,25,100,0.75),
+        rgba(45,25,100,0.75)
+    ), url("college2.jpeg") center/cover;
+
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #7255e9;
+    font-size: 34px;
+    margin: 25px 0;
+}
+
+.intro {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    border-left: 6px solid #7255e9;
+    box-shadow: 0 5px 18px #00000015;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.facility {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #e1d9ff;
+    box-shadow: 0 5px 18px #00000015;
+    transition: 0.3s;
+}
+
+.facility:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px #7255e933;
+}
+
+.facility img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.content {
+    padding: 25px;
+}
+
+h2 {
+    color: #7255e9;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+}
+
+footer {
+    background: #7255e9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+@media(max-width: 650px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .facility img {
+        height: 210px;
+    }
+}
+.facility-video {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.facility-video h2 {
+    color: #7255E9;
+}
+
+.facility-video video {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background: #171323;
+    border-radius: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a href="sandip.html" class="back">
+        ← Back
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Campus Facilities</h1>
+    <p>Sandip University | Nashik, Maharashtra</p>
+</section>
+
+<div class="container">
+
+    <h2 class="heading">University Infrastructure</h2>
+
+    <div class="intro">
+        <h2>🏫 Campus Facilities Overview</h2>
+
+        <p>
+            A well-equipped university campus supports
+            academic excellence, practical learning,
+            student wellbeing and professional development.
+            Explore the different campus facilities
+            and student resources below.
+        </p>
+    </div>
+    <div class="facility-video">
+
+    <video controls playsinline>
+        <source src="1000037343.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+<h2>Overview</h2>
+
+<!-- Existing overview matter -->
+
+    <div class="grid">
+
+        <!-- Library -->
+
+        <div class="facility">
+            <img src="sandip-library.jpg"
+                 alt="University Library">
+
+            <div class="content">
+                <h2>📚 Central Library</h2>
+
+                <p>
+                    A dedicated learning environment
+                    for academic reading, reference
+                    materials, research and independent
+                    study.
+                </p>
+            </div>
+        </div>
+
+        <!-- Laboratories -->
+
+        <div class="facility">
+            <img src="sandip-lab.jpg"
+                 alt="University Laboratory">
+
+            <div class="content">
+                <h2>🔬 Modern Laboratories</h2>
+
+                <p>
+                    Practical learning spaces designed
+                    to help students understand
+                    scientific concepts through
+                    experiments and hands-on activities.
+                </p>
+            </div>
+        </div>
+
+        <!-- Classrooms -->
+
+        <div class="facility">
+            <img src="sandip-classroom.jpg"
+                 alt="Smart Classroom">
+
+            <div class="content">
+                <h2>🖥️ Smart Classrooms</h2>
+
+                <p>
+                    Technology-supported classrooms
+                    designed for interactive teaching,
+                    presentations and collaborative
+                    academic learning.
+                </p>
+            </div>
+        </div>
+
+        <!-- Hostel -->
+
+        <div class="facility">
+            <img src="sandip-hostel.jpg"
+                 alt="Student Hostel">
+
+            <div class="content">
+                <h2>🏠 Hostel Facilities</h2>
+
+                <p>
+                    Residential accommodation
+                    supporting student comfort,
+                    campus life and a focused
+                    academic environment.
+                </p>
+            </div>
+        </div>
+
+        <!-- Sports -->
+
+        <div class="facility">
+            <img src="sandip-sports.jpg"
+                 alt="Sports Facilities">
+
+            <div class="content">
+                <h2>🏏 Sports & Recreation</h2>
+
+                <p>
+                    Sports and recreational
+                    activities encourage teamwork,
+                    physical fitness and student
+                    participation.
+                </p>
+            </div>
+        </div>
+
+        <!-- Canteen -->
+
+        <div class="facility">
+            <img src="sandip-canteen.jpg"
+                 alt="University Canteen">
+
+            <div class="content">
+                <h2>🍽️ Cafeteria</h2>
+
+                <p>
+                    A campus dining space where
+                    students can enjoy meals,
+                    take breaks and interact
+                    with their classmates.
+                </p>
+            </div>
+        </div>
+
+        <!-- Auditorium -->
+
+        <div class="facility">
+            <img src="sandip-auditorium.jpg"
+                 alt="University Auditorium">
+
+            <div class="content">
+                <h2>🎤 Auditorium</h2>
+
+                <p>
+                    A venue for seminars,
+                    workshops, conferences,
+                    cultural programmes and
+                    academic events.
+                </p>
+            </div>
+        </div>
+
+        
+</div>
+
+<footer>
+    <strong>NB Vidhya</strong><br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chettinad University | NB Vidhya</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    color:#171323;
+    min-height:100vh;
+    background:
+    linear-gradient(
+        rgba(255,255,255,0.80),
+        rgba(255,255,255,0.85)
+    ),
+    url("college4.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+header{
+    background:linear-gradient(135deg,#7255e9,#4328a0);
+    color:white;
+    text-align:center;
+    padding:25px 15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+header h1{
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+header p{
+    font-size:17px;
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px 20px;
+}
+
+.hero h2{
+    font-size:32px;
+    color:#4328a0;
+    margin-bottom:12px;
+}
+
+.hero p{
+    font-size:17px;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:25px auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.info{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:white;
+    padding:25px;
+    min-height:85px;
+    border-radius:20px;
+    border-left:6px solid #7255e9;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    text-decoration:none;
+    color:#171323;
+    font-size:21px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.info:hover{
+    background:#7255e9;
+    color:white;
+    transform:translateY(-5px);
+}
+
+.arrow{
+    color:#7255e9;
+    font-size:25px;
+}
+
+.info:hover .arrow{
+    color:white;
+}
+
+.back{
+    text-align:center;
+    margin:30px 0;
+}
+
+.back a{
+    display:inline-block;
+    background:#7255e9;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#4328a0;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:35px;
+}
+
+@media(max-width:600px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:25px;
+    }
+
+    .hero h2{
+        font-size:24px;
+    }
+
+    .info{
+        font-size:18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Chettinad University</h1>
+    <p>NB Vidhya | Educational Consultancy</p>
+</header>
+
+<section class="hero">
+    <h2>Explore Chettinad University</h2>
+    <p>Kelambakkam, Tamil Nadu</p>
+</section>
+
+<div class="container">
+
+    <a href="chettinad-about.html" class="info">
+        <span>📖 About</span>
+        <span class="arrow">➜</span>
+    </a>
+
+    <a href="chettinad-courses.html" class="info">
+        <span>🎓 Courses</span>
+        <span class="arrow">➜</span>
+    </a>
+
+    <a href="chettinad-fees.html" class="info">
+        <span>💰feestructure</span>
+        <span class="arrow">➜</span>
+    </a>
+
+    <a href="chettinad-facilities.html" class="info">
+        <span>🏫 Facilities</span>
+        <span class="arrow">➜</span>
+    </a>
+
+    <a href="chettinad-placements.html" class="info">
+        <span>💼 Placements</span>
+        <span class="arrow">➜</span>
+    </a>
+
+    <a href="chettinad-contacts.html" class="info">
+        <span>📞 Contacts</span>
+        <span class="arrow">➜</span>
+    </a>
+
+</div>
+
+<div class="back">
+    <a href="index.html">← Back to Home</a>
+</div>
+
+<footer>
+    NB Vidhya | KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Engineering & Technology | Sandip University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #324fcb);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(45,25,100,0.75),
+        rgba(45,25,100,0.75)
+    ), url("college2.jpeg") center/cover;
+
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 19px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #7255e9;
+    font-size: 34px;
+    margin: 25px 0;
+}
+
+.course-card {
+    background: white;
+    border-radius: 20px;
+    border-left: 6px solid #7255e9;
+    box-shadow: 0 5px 18px #00000015;
+    margin-bottom: 30px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.content {
+    padding: 25px;
+}
+
+.content h2 {
+    color: #7255e9;
+    font-size: 27px;
+    margin-top: 0;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.details {
+    background: #f2eeff;
+    padding: 18px;
+    border-radius: 12px;
+    line-height: 1.9;
+}
+
+footer {
+    background: #7255e9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 650px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .course-card img {
+        height: 220px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+}
+.engineering-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+.engineering-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+    border-bottom: 5px solid #7255e9;
+    transition: 0.3s;
+}
+
+.engineering-card:hover {
+    transform: translateY(-5px);
+}
+
+.engineering-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.engineering-card h3 {
+    text-align: center;
+    color: #7255e9;
+    padding: 15px;
+    margin: 0;
+    font-size: 21px;
+}
+
+@media (max-width: 600px) {
+    .engineering-gallery {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+}
+.course-detail {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 25px auto;
+    border-left: 6px solid #7255e9;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    max-width: 1000px;
+    color: #171323;
+}
+
+.course-detail img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.course-detail h2 {
+    color: #7255e9;
+    text-align: center;
+}
+
+.course-detail h3 {
+    color: #7255e9;
+}
+
+.course-detail p,
+.course-detail li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a href="sandip-courses.html" class="back">
+        ← Back
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Engineering & Technology</h1>
+    <p>Sandip University | Nashik, Maharashtra</p>
+</section>
+
+<div class="container">
+
+<h2 class="heading">Explore Engineering Branches</h2>
+
+<!-- CSE -->
+
+<div class="course-card">
+
+    <img src="sandip-cse.jpg" alt="Computer Science">
+
+    <div class="content">
+
+        <h2>Computer Science & Engineering</h2>
+
+        <p>
+            Computer Science and Engineering focuses on
+            software development, programming, databases,
+            computer networks and modern computing
+            technologies.
+        </p>
+
+        <div class="details">
+            <strong>Duration:</strong> 4 Years<br>
+            <strong>Key Skills:</strong> Programming,
+            Software Development, Databases<br>
+            <strong>Career Opportunities:</strong>
+            Software Engineer, Web Developer,
+            Application Developer
+        </div>
+
+    </div>
+</div>
+
+<!-- AI & ML -->
+
+<div class="course-card">
+
+    <img src="sandip-aiml.jpg" alt="Artificial Intelligence">
+
+    <div class="content">
+
+        <h2>Artificial Intelligence & Machine Learning</h2>
+
+        <p>
+            This field focuses on intelligent systems,
+            machine learning algorithms, data analysis,
+            automation and emerging AI technologies.
+        </p>
+
+        <div class="details">
+            <strong>Duration:</strong> 4 Years<br>
+            <strong>Key Skills:</strong> Python,
+            Machine Learning, Data Analytics<br>
+            <strong>Career Opportunities:</strong>
+            AI Engineer, ML Engineer, Data Scientist
+        </div>
+
+    </div>
+</div>
+
+<!-- Mechanical -->
+
+<div class="course-card">
+
+    <img src="sandip-mechanical.jpg" alt="Mechanical Engineering">
+
+    <div class="content">
+
+        <h2>Mechanical Engineering</h2>
+
+        <p>
+            Mechanical Engineering explores the design,
+            manufacturing and operation of machines,
+            mechanical systems and industrial equipment.
+        </p>
+
+        <div class="details">
+            <strong>Duration:</strong> 4 Years<br>
+            <strong>Key Skills:</strong> CAD,
+            Manufacturing, Thermodynamics<br>
+            <strong>Career Opportunities:</strong>
+            Mechanical Engineer, Design Engineer,
+            Manufacturing Engineer
+        </div>
+
+    </div>
+</div>
+
+<!-- Electrical -->
+
+<div class="course-card">
+
+    <img src="sandip-electrical.jpg" alt="Electrical Engineering">
+
+    <div class="content">
+
+        <h2>Electrical Engineering</h2>
+
+        <p>
+            Electrical Engineering focuses on electrical
+            circuits, power systems, electrical machines,
+            renewable energy and industrial automation.
+        </p>
+
+        <div class="details">
+            <strong>Duration:</strong> 4 Years<br>
+            <strong>Key Skills:</strong> Power Systems,
+            Electrical Machines, Automation<br>
+            <strong>Career Opportunities:</strong>
+            Electrical Engineer, Power Engineer,
+            Automation Engineer
+        </div>
+
+    </div>
+</div>
+<section class="course-detail">
+
+    <h2>Aeronautical Engineering</h2>
+
+    <img src="sandip-aeronautical.jpg"
+         alt="Aeronautical Engineering">
+
+    <h3>About the Course</h3>
+
+    <p>
+        Aeronautical Engineering focuses on the
+        design, development and testing of aircraft.
+        Students learn about aerodynamics, aircraft
+        structures, propulsion systems and aviation
+        technology.
+    </p>
+
+    <h3>Key Subjects</h3>
+
+    <ul>
+        <li> Aerodynamics </li>
+        <li> Aircraft Structures </li>
+        <li> Aircraft Propulsion </li>
+        <li> Flight Mechanics </li>
+        <li> Aircraft Design </li>
+        <li> Aviation Technology </li>
+    </ul>
+
+    <h3>Career Opportunities</h3>
+
+    <ul>
+        <li> Aeronautical Engineer </li>
+        <li> Aircraft Design Engineer </li>
+        <li> Aerospace Engineer </li>
+        <li> Aviation Engineer </li>
+    </ul>
+
+</section>
+<section class="course-detail">
+
+    <h2>LL.B. (Hons.)</h2>
+
+    <img src="sandip-llb.jpg"
+         alt="Law and Legal Studies">
+
+    <h3>About the Course</h3>
+
+    <p>
+        Law is a professional course that helps
+        students understand legal systems,
+        constitutional rights, corporate regulations
+        and legal procedures. It develops legal
+        reasoning, communication and research skills.
+    </p>
+
+    <h3>Key Subjects</h3>
+
+    <ul>
+        <li> Constitutional Law </li>
+        <li> Criminal Law </li>
+        <li> Civil Law </li>
+        <li> Corporate Law </li>
+        <li> Contract Law </li>
+        <li> Legal Research </li>
+    </ul>
+
+    <h3>Career Opportunities</h3>
+
+    <ul>
+        <li> Advocate </li>
+        <li> Legal Advisor </li>
+        <li> Corporate Lawyer </li>
+        <li> Legal Consultant </li>
+        <li> Legal Officer </li>
+    </ul>
+
+</section>
+</div>
+
+<footer>
+    <strong>NB Vidhya</strong><br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Enquiry | NB Vidhya</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #4930b5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 8px 0;
+}
+
+.container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #7255e9;
+}
+
+.section {
+    color: #7255e9;
+    border-bottom: 2px solid #7255e9;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #7255e9;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #4930b5;
+}
+
+.back {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NB Vidhya</h1>
+    <p>Educational Consultancy</p>
+    <p>KNOWLEDGE.GUIDANCE.GROWTH</p>
+    <a href="index.html" class="back">← Back to Home</a>
+</header>
+
+<div class="container">
+
+    <h2>🎓 Student Admission Enquiry</h2>
+    <p>Fill in your details for college admission guidance.</p>
+
+    <form id="enquiryForm">
+
+        <h3 class="section">👤 Personal Details</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Student Name</label>
+                <input type="text" name="studentName" required>
+            </div>
+
+            <div>
+                <label>Mobile Number</label>
+                <input type="tel" name="phone" required>
+                
+            </div>
+
+            <div>
+                <label>Email ID</label>
+                <input type="email" name="email"
+                placeholder="Enter email ID" required>
+            </div>
+
+            <div>
+                <label>State</label>
+                <input type="text" name="state"
+                placeholder="Enter your state" required>
+            </div>
+
+            <div>
+                <label>District</label>
+                <input type="text" name="district"
+                placeholder="Enter your district" required>
+            </div>
+
+        </div>
+
+        <h3 class="section">📚 Academic Details</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Current Qualification</label>
+                <select name="qualification" required>
+                    <option value="">Select Qualification</option>
+                    <option>10th</option>
+                    <option>Intermediate</option>
+                    <option>Diploma</option>
+                    <option>Degree</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Percentage</label>
+                <input type="number" name="percentage"
+                min="0" max="100" step="0.01"
+                placeholder="Enter percentage">
+            </div>
+
+        </div>
+
+        <h3 class="section">🏫 Admission Details</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Interested University</label>
+                <select name="university" required>
+                    <option value="">Select University</option>
+                    <option>Sanskriti University</option>
+                    <option>Sandip University</option>
+                    <option>ITM University</option>
+                    <option>Chettinad University</option>
+                    <option>Need Guidance</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Interested Course</label>
+                <input type="text" name="course"
+                placeholder="Example: B.Tech CSE" required>
+            </div>
+
+            <div class="full">
+                <label>Message / Requirements</label>
+                <textarea name="message" rows="4"
+                placeholder="Ask about fees, hostel, placements or admissions"></textarea>
+            </div>
+
+        </div>
+
+        <button type="submit">Submit Enquiry</button>
+
+        <p id="status" role="status"></p>
+
+    </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "16eA7dSlkGcx3f353"
+});
+
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("status").textContent =
+    "Sending...";
+
+    emailjs.sendForm(
+        "service_963kpp8",
+        "template_ldv0uyt",
+        this
+    ).then(function() {
+
+        document.getElementById("status").textContent =
+        "Enquiry submitted successfully!";
+
+        document.getElementById("enquiryForm").reset();
+
+    }, function(error) {
+
+        document.getElementById("status").textContent =
+        "Submission failed. Please try again.";
+
+    });
+});
+</script>
+</body>
+</html>

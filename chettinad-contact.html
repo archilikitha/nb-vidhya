@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Chettinad University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #171323;
+    background: #f7f5ff;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #324fcb);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(45,25,100,0.75),
+        rgba(45,25,100,0.75)
+    ), url("college4.jpeg") center/cover;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #7255e9;
+    font-size: 36px;
+    margin: 30px 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: white;
+    border: 1px solid #e1d9ff;
+    border-left: 6px solid #7255e9;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 15px #00000012;
+    overflow-wrap: anywhere;
+}
+
+.contact-card h2 {
+    color: #7255e9;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.contact-card p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contact-card a {
+    color: #7255e9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+.address {
+    background: white;
+    border-radius: 20px;
+    border-left: 6px solid #7255e9;
+    padding: 25px;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+.address h2 {
+    color: #7255e9;
+}
+
+.map-button {
+    display: inline-block;
+    background: #7255e9;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    background: #7255e9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+@media (max-width: 650px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a class="back" href="chettinad.html">
+        ← Back
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Contact Us</h1>
+    <p>Chettinad University | Chennai</p>
+</section>
+
+<div class="container">
+
+<h2 class="heading">University Contact Details</h2>
+
+<div class="contact-grid">
+
+    <div class="contact-card">
+        <h2>📞 Admission Enquiry</h2>
+        <p>
+            <a href="tel:+918447892022">
+                +91 84478 92022
+            </a>
+        </p>
+        <p>
+            <a href="mailto:admissions@care.edu.in">
+                admissions@care.edu.in
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>☎️ Office Contact</h2>
+        <p>
+            <a href="tel:+914447411000">
+                +91 44 4741 1000
+            </a>
+        </p>
+        <p>
+            Fax: +91 44 4741 1011
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>📧 General Enquiry</h2>
+        <p>
+            <a href="mailto:mail@care.edu.in">
+                mail@care.edu.in
+            </a>
+        </p>
+        <p>
+            <a href="mailto:enquiry@care.edu.in">
+                enquiry@care.edu.in
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>🌐 Official Website</h2>
+        <p>
+            <a href="https://care.edu.in/"
+               target="_blank" rel="noopener">
+                www.care.edu.in →
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>🏢 Registrar Office</h2>
+        <p>
+            <a href="tel:+914447411012">
+                +91 44 4741 1012
+            </a>
+        </p>
+        <p>
+            <a href="mailto:registrar@care.edu.in">
+                registrar@care.edu.in
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>📝 Examination Office</h2>
+        <p>
+            <a href="tel:+914447419010">
+                +91 44 4741 9010
+            </a>
+        </p>
+        <p>
+            <a href="mailto:coe@care.edu.in">
+                coe@care.edu.in
+            </a>
+        </p>
+    </div>
+
+    <div class="contact-card">
+        <h2>💰 Finance Office</h2>
+        <p>
+            <a href="tel:+914447411000">
+                +91 44 4741 1000
+            </a>
+        </p>
+        <p>Contact the university for fee enquiries.</p>
+    </div>
+
+    <div class="contact-card">
+        <h2>🎓 Admission Application</h2>
+        <p>
+            <a href="https://care.edu.in/admission-enquiry/"
+               target="_blank" rel="noopener">
+                Apply / Admission Enquiry →
+            </a>
+        </p>
+    </div>
+
+</div>
+
+<div class="address">
+
+    <h2>📍 Campus Address</h2>
+
+    <p>
+        Chettinad Academy of Research and Education
+        (CARE),<br>
+        Chettinad Health City,<br>
+        Rajiv Gandhi Salai (OMR),<br>
+        Kelambakkam,<br>
+        Chengalpattu District,<br>
+        Tamil Nadu – 603103, India.
+    </p>
+
+    <a class="map-button"
+       href="https://www.google.com/maps/search/?api=1&query=Chettinad+Academy+of+Research+and+Education+Kelambakkam"
+       target="_blank" rel="noopener">
+        📍 View on Google Maps
+    </a>
+
+</div>
+
+</div>
+
+<footer>
+    <strong>NB Vidhya</strong><br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

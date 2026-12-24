@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About ITM University | NB Vidhya</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #4328a0);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand span {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 350px;
+    background:
+        linear-gradient(rgba(30,15,70,0.55),
+        rgba(30,15,70,0.65)),
+        url("college3.jpeg") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 5%;
+}
+
+h2 {
+    color: #593cc5;
+    font-size: 28px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-left: 6px solid #7255e9;
+}
+
+.section p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.campus-video {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #171323;
+    border-radius: 15px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 4px solid #7255e9;
+}
+
+.card h3 {
+    color: #593cc5;
+    margin-top: 0;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* CAMPUS PHOTO AND VIDEO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.photo {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.photo img,
+.gallery-video {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #f0edff;
+    border-radius: 12px;
+}
+
+.gallery-video {
+    background: #171323;
+}
+
+.photo h3 {
+    color: #593cc5;
+    margin: 15px 0 8px;
+}
+
+footer {
+    background: #4328a0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+    .overview,
+    .grid,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .campus-video,
+    .photo img,
+    .gallery-video {
+        height: 220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <span>Educational Consultancy</span>
+    </div>
+
+    <a href="itm.html" class="back">
+        ← Back to University
+    </a>
+</header>
+
+<section class="hero">
+    <h1>About ITM University</h1>
+    <p>Education • Innovation • Career Growth</p>
+</section>
+
+<main class="container">
+
+    <section class="section">
+        <div class="overview">
+
+            <div>
+                <h2>University Overview</h2>
+
+                <p>
+                    ITM University offers students opportunities
+                    to explore higher education across different
+                    academic disciplines.
+                </p>
+
+                <p>
+                    The university experience combines academic
+                    learning, practical knowledge, skill development
+                    and career preparation.
+                </p>
+
+                <p>
+                    Students can explore courses based on their
+                    interests, career goals and academic background.
+                </p>
+            </div>
+
+            <video class="campus-video" controls playsinline>
+                <source src="itm-campus.mp4" type="video/mp4">
+            </video>
+
+        </div>
+    </section>
+
+    <h2>Vision & Mission</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🎯 Vision</h3>
+            <p>
+                To encourage quality education, innovation,
+                professional excellence and responsible
+                leadership among students.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Mission</h3>
+            <p>
+                To support students through practical learning,
+                academic guidance, research opportunities
+                and career-oriented education.
+            </p>
+        </div>
+
+    </div>
+
+    <h2>Academic Experience</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🎓 Academic Programs</h3>
+            <p>
+                Explore undergraduate and postgraduate
+                programs across various disciplines.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔬 Practical Learning</h3>
+            <p>
+                Develop technical knowledge through
+                laboratory sessions, projects and
+                practical activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Career Development</h3>
+            <p>
+                Prepare for professional opportunities
+                through skill development, training
+                and career guidance.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Student Development</h3>
+            <p>
+                Build communication, teamwork,
+                leadership and problem-solving skills
+                through student activities.
+            </p>
+        </div>
+
+    </div>
+
+    <h2>Campus Gallery</h2>
+
+    <div class="gallery">
+
+        <div class="photo">
+
+            <video class="gallery-video" controls playsinline>
+                <source src="itm-campuslife.mp4"
+                        type="video/mp4">
+            </video>
+
+            <h3>University Campus Life</h3>
+
+        </div>
+
+
+        <div class="photo">
+            <img src="itm-library.jpg" alt="ITM University Library">
+            <h3>University Library</h3>
+        </div>
+
+        <div class="photo">
+            <img src="itm-lab.jpg" alt="ITM University Laboratory">
+            <h3>University Laboratories</h3>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © NB Vidhya | Educational Consultancy
+    <p>KNOWLEDGE.GUIDANCE.GROWTH</p>
+</footer>
+
+</body>
+</html>

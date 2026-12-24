@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>About Sanskriti University | NB Vidhya</title>
+
+    <style>
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #f5f3fc;
+        color: #29243a;
+    }
+
+    /* HEADER */
+
+    header {
+        background: linear-gradient(
+            135deg, #7255e9, #4430a0
+        );
+        color: white;
+        padding: 22px 6%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .brand {
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .brand small {
+        display: block;
+        font-size: 13px;
+        font-weight: normal;
+        letter-spacing: 1px;
+    }
+
+    .back-btn {
+        background: white;
+        color: #7255e9;
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    /* COLLEGE BANNER */
+
+    .banner {
+        background:
+        linear-gradient(
+            rgba(25,15,65,0.55),
+            rgba(25,15,65,0.65)
+        ),
+        url('college1.jpeg');
+
+        background-size: cover;
+        background-position: center;
+        min-height: 320px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        padding: 30px;
+    }
+
+    .banner h1 {
+        font-size: 46px;
+        margin-bottom: 12px;
+    }
+
+    .banner p {
+        font-size: 20px;
+    }
+
+    /* MAIN CONTENT */
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 35px 25px;
+    }
+
+    .section {
+        background: white;
+        border-radius: 18px;
+        padding: 30px;
+        margin-bottom: 25px;
+        box-shadow: 0 5px 20px
+        rgba(55,35,110,0.08);
+        border: 1px solid #e7e1fa;
+    }
+
+    .section h2 {
+        color: #7255e9;
+        font-size: 28px;
+        border-left: 5px solid #7255e9;
+        padding-left: 15px;
+        margin-bottom: 18px;
+    }
+
+    .section p {
+        font-size: 17px;
+        line-height: 1.8;
+        color: #49445a;
+    }
+
+    /* OVERVIEW */
+
+    .overview {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .overview-text {
+        flex: 1;
+    }
+
+    .overview img {
+        width: 38%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 14px;
+    }
+
+    /* SCALE CARDS */
+
+    .scale-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .scale-card {
+        background: #f2eeff;
+        border-radius: 12px;
+        padding: 22px;
+        text-align: center;
+    }
+
+    .scale-card h3 {
+        color: #7255e9;
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .scale-card p {
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        background: #4430a0;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+
+        .overview {
+            flex-direction: column;
+        }
+
+        .overview img {
+            width: 100%;
+        }
+
+        .scale-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+        }
+
+        .brand {
+            font-size: 22px;
+        }
+    }
+    .campus-life {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.video-box {
+    position: relative;
+    width: 45%;
+    display: block;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #0002;
+}
+
+.video-box video {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #7255e9;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.campus-text {
+    flex: 1;
+}
+
+.video-label {
+    color: #7255e9;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .campus-life {
+        flex-direction: column;
+    }
+
+    .video-box {
+        width: 100%;
+    }
+}
+.ranking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.ranking-grid a {
+    display: block;
+    background: white;
+    border: 1px solid #ded7fa;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    text-align: center;
+    padding-bottom: 18px;
+    box-shadow: 0 5px 15px #00000015;
+    transition: 0.3s;
+}
+
+.ranking-grid a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #7255e940;
+}
+
+.ranking-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.ranking-grid h3 {
+    color: #7255e9;
+    font-size: 21px;
+    margin: 15px 8px 5px;
+}
+
+.ranking-grid p {
+    color: #49445a;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .ranking-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a href="sanskriti.html" class="back-btn">
+        ← Back
+    </a>
+
+</header>
+
+<!-- COLLEGE BANNER -->
+
+<div class="banner">
+
+    <h1>Sanskriti University</h1>
+
+    <p>Mathura, Uttar Pradesh</p>
+
+</div>
+
+<div class="container">
+
+    <!-- UNIVERSITY OVERVIEW -->
+
+    <section class="section overview">
+
+        <div class="overview-text">
+
+            <h2>University Overview</h2>
+          <p>
+        Sanskriti University, established in 2016,
+        is a private multidisciplinary university
+        located in Mathura, Uttar Pradesh.
+        The university focuses on quality education,
+        practical learning, research and innovation.
+        With a modern campus and diverse academic
+        programmes, it aims to prepare students
+        for professional careers and future
+        opportunities.
+    </p>
+        </div>
+
+        <img src="sans1.jpeg"
+        alt="Sanskriti University Campus">
+
+    </section>
+
+    <!-- CAMPUS LIFE -->
+
+    <section class="section campus-life">
+
+    <a href="campus-life.mp4"
+       target="_blank"
+       class="video-box">
+
+        <video preload="metadata" muted>
+            <source src="campus-life.mp4"
+                    type="video/mp4">
+        </video>
+
+        <span class="play-btn">▶</span>
+
+    </a>
+
+    <div class="campus-text">
+
+        <h2>Campus Life</h2>
+
+        <p>
+            Experience vibrant campus life at
+            Sanskriti University, with cultural
+            events, sports activities, student
+            clubs and academic opportunities.
+        </p>
+
+        <p class="video-label">
+        </p>
+
+    </div>
+
+    </section>
+
+    <!-- SCALE -->
+
+    <section class="section">
+
+        <h2>Scale</h2>
+
+        <p>
+            The university brings together
+            multiple academic disciplines
+            and professional programs.
+        </p>
+
+        <div class="scale-grid">
+
+            <div class="scale-card">
+                <h3>Academic Programs</h3>
+                <p>Multiple disciplines</p>
+            </div>
+
+            <div class="scale-card">
+                <h3>Campus Facilities</h3>
+                <p>Learning and student support</p>
+            </div>
+
+            <div class="scale-card">
+                <h3>Student Development</h3>
+                <p>Academic and practical learning</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RANKING AND RESEARCH -->
+
+    <!-- RANKING AND RESEARCH -->
+
+<section class="section rankings">
+
+    <h2>Ranking and Research</h2>
+
+    <p>
+        Explore the rankings and recognitions
+        of Sanskriti University.
+    </p>
+
+    <div class="ranking-grid">
+
+        <a href="1000036852.jpg" target="_blank">
+            <img src="1000036852.jpg">
+            <h3>The Week</h3>
+            <p>Best Universities 2026</p>
+        </a>
+
+        <a href="1000036849.jpg" target="_blank">
+            <img src="1000036849.jpg">
+            <h3>The Week</h3>
+            <p>Engineering Rankings</p>
+        </a>
+
+        <a href="1000036843.jpg" target="_blank">
+            <img src="1000036843.jpg">
+            <h3>India Today</h3>
+            <p>Course Rankings</p>
+        </a>
+
+        <a href="1000036846.jpg" target="_blank">
+            <img src="1000036846.jpg">
+            <h3>India Today</h3>
+            <p>Regional Rankings</p>
+        </a>
+
+        <a href="1000036835.jpg" target="_blank">
+            <img src="1000036835.jpg">
+            <h3>India Today</h3>
+            <p>University Recognition</p>
+        </a>
+
+        <a href="1000036840.jpg" target="_blank">
+            <img src="1000036840.jpg">
+            <h3>Careers360</h3>
+            <p>University Rankings</p>
+        </a>
+
+        <a href="1000036836.jpg" target="_blank">
+            <img src="1000036836.jpg">
+            <h3>Careers360</h3>
+            <p>Business School Rankings</p>
+        </a>
+
+        <a href="1000036829.jpg" target="_blank">
+            <img src="1000036829.jpg">
+            <h3>The Week</h3>
+            <p>Business School Rankings</p>
+        </a>
+
+    </div>
+
+</section>
+</div>
+
+<footer>
+    NB Vidhya | Educational Consultancy
+</footer>
+
+</body>
+</html>

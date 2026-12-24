@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Placements | Chettinad University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #171323;
+    background: #f7f5ff;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #324fcb);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(45,25,100,0.75),
+        rgba(45,25,100,0.75)
+    ), url("college4.jpeg") center/cover;
+
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #7255e9;
+    font-size: 36px;
+    margin: 30px 0;
+}
+
+.overview {
+    background: white;
+    border-radius: 20px;
+    border-left: 6px solid #7255e9;
+    padding: 25px;
+    line-height: 1.7;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.overview h2 {
+    color: #7255e9;
+}
+
+.placement-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.placement-card {
+    background: white;
+    border: 1px solid #e1d9ff;
+    border-left: 6px solid #7255e9;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.placement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px #7255e933;
+}
+
+.placement-card h2 {
+    color: #7255e9;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.placement-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.amount {
+    color: #34236b;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.note {
+    background: white;
+    border: 1px solid #e1d9ff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #7255e9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+@media (max-width: 650px) {
+    .placement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a class="back" href="chettinad.html">
+        ← Back
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Placements & Career</h1>
+    <p>Chettinad University | Chennai</p>
+</section>
+
+<div class="container">
+
+<h2 class="heading">Placement Overview</h2>
+
+<div class="overview">
+    <h2>🎓 Career Guidance & Placement Cell</h2>
+
+    <p>
+        Chettinad Academy of Research and Education
+        provides career counselling and placement
+        assistance through its dedicated placement cell.
+    </p>
+
+    <p>
+        Students receive support through professional
+        training, internship opportunities, skill
+        development and career guidance.
+    </p>
+</div>
+
+<h2 class="heading">Salary Packages</h2>
+
+<div class="placement-grid">
+
+    <div class="placement-card">
+        <h2>💼 UG – 3 Years</h2>
+        <p>Median Salary Package</p>
+        <div class="amount">₹3.70 LPA</div>
+        <p>Students Placed: 19</p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🎓 UG – 4 Years</h2>
+        <p>Median Salary Package</p>
+        <div class="amount">₹4.80 LPA</div>
+        <p>Students Placed: 94</p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🏥 UG – 5 Years</h2>
+        <p>Median Salary Package</p>
+        <div class="amount">₹9.80 LPA</div>
+        <p>Students Placed: 239</p>
+    </div>
+
+    <div class="placement-card">
+        <h2>📚 PG – 2 Years</h2>
+        <p>Median Salary Package</p>
+        <div class="amount">₹6.20 LPA</div>
+        <p>Students Placed: 27</p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🩺 PG – 3 Years</h2>
+        <p>Median Salary Package</p>
+        <div class="amount">₹18.50 LPA</div>
+        <p>Students Placed: 126</p>
+    </div>
+
+</div>
+
+<h2 class="heading">Placement Training</h2>
+
+<div class="placement-grid">
+
+    <div class="placement-card">
+        <h2>🗣️ Communication Skills</h2>
+        <p>
+            Professional communication and soft skills
+            development for career preparation.
+        </p>
+    </div>
+
+    <div class="placement-card">
+        <h2>📝 Resume Preparation</h2>
+        <p>
+            Guidance for preparing professional
+            resumes and career profiles.
+        </p>
+    </div>
+
+    <div class="placement-card">
+        <h2>💻 Interview Preparation</h2>
+        <p>
+            Interview skills and professional
+            aptitude development.
+        </p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🏢 Internship Support</h2>
+        <p>
+            Practical learning opportunities through
+            hospitals and relevant organisations.
+        </p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🎯 Career Counselling</h2>
+        <p>
+            Career guidance based on students'
+            interests and professional goals.
+        </p>
+    </div>
+
+    <div class="placement-card">
+        <h2>🤝 Campus Recruitment</h2>
+        <p>
+            Placement cell coordinates with
+            organisations for recruitment activities.
+        </p>
+    </div>
+
+</div>
+
+<div class="note">
+    <strong>⚠️ Placement Information</strong>
+
+    <p>
+        Source: NIRF 2026 data,
+        academic year 2024-25.
+    </p>
+
+    <p>
+        LPA means Lakhs Per Annum.
+        These are median salary packages,
+        not highest or guaranteed packages.
+        Actual salaries depend on course,
+        skills and recruitment opportunities.
+    </p>
+
+    <a href="https://care.edu.in/prospective-student/"
+       target="_blank" rel="noopener">
+        Official University Information →
+    </a>
+</div>
+
+</div>
+
+<footer>
+    <strong>NB Vidhya</strong><br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>

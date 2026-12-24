@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandip University Fees | NB Vidya</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,.85)),
+ url("background2.jpeg") center/cover fixed;
+ color:#241B3D;
+}
+header{
+ background:linear-gradient(135deg,#7255E9,#324FCB);
+ color:white;text-align:center;padding:30px 15px;
+}
+header h1{margin:0;font-size:34px}
+header p{margin-bottom:0}
+.container{max-width:1150px;margin:auto;padding:25px}
+.back{
+ display:inline-block;background:#7255E9;color:white;
+ text-decoration:none;padding:12px 20px;border-radius:10px;
+}
+.heading{text-align:center;margin:25px 0}
+.heading h2{color:#5135bd;font-size:30px}
+.heading p{color:#666}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:20px;
+}
+.card{
+ background:white;padding:22px;border-radius:18px;
+ border-left:6px solid #7255E9;
+ box-shadow:0 5px 15px #00000015;
+}
+.card h3{margin-top:0;color:#4932b0;font-size:19px}
+.total{
+ font-size:27px;font-weight:bold;color:#5135bd;
+ margin:12px 0;
+}
+.sem{
+ display:flex;justify-content:space-between;
+ padding:8px 0;border-bottom:1px solid #eee;
+ font-size:14px;gap:10px;
+}
+.extra{
+ background:#f2efff;padding:12px;border-radius:10px;
+ margin-top:14px;font-size:13px;line-height:1.8;
+}
+.note{
+ background:#fff8e9;padding:15px;border-radius:12px;
+ margin-top:22px;font-size:14px;line-height:1.6;
+}
+footer{
+ background:#7255E9;color:white;text-align:center;
+ padding:20px;margin-top:30px;
+}
+@media(max-width:650px){
+ .grid{grid-template-columns:1fr}
+ header h1{font-size:27px}
+ .container{padding:16px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Sandip University</h1>
+<p>Fee Structure | Academic Year 2026–2027</p>
+</header>
+
+<div class="container">
+
+<a href="index.html" class="back">← Back to Home</a>
+
+<div class="heading">
+<h2>Course-wise Fee Structure</h2>
+<p>Explore tuition and hostel fee details</p>
+</div>
+
+<div class="grid" id="fees"></div>
+
+<div class="note">
+<b>Additional Charges:</b><br>
+Uniform Kit: ₹6,000<br>
+College Caution Deposit: ₹3,000<br>
+Hostel Caution Deposit: ₹5,000<br>
+Examination Fee: ₹2,500 per semester<br><br>
+Note: Fees are displayed as per the provided 2026–2027 fee structure. Please confirm the final payable amount with the university.
+</div>
+
+</div>
+
+<footer>
+NB Vidya | KNOWLEDGE. GUIDANCE. GROWTH.
+</footer>
+
+<script>
+const courses = [
+{
+name:"CSE & CSE Specializations",
+total:"₹10,00,000",
+sem:["₹2,40,000","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571"]
+},
+{
+name:"Aeronautical & Aerospace",
+total:"₹9,60,000",
+sem:["₹2,00,000","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571","₹1,08,571"]
+},
+{
+name:"Mechanical Engineering",
+total:"₹7,60,000",
+sem:["₹1,52,000","₹86,857","₹86,857","₹86,857","₹86,857","₹86,857","₹86,857","₹86,857"]
+},
+{
+name:"Electronics & Telecommunications (Lateral Entry)",
+total:"₹6,30,000",
+sem:["₹1,80,000","₹90,000","₹90,000","₹90,000","₹90,000","₹90,000"]
+},
+{
+name:"Mechanical, Civil & Electrical Engineering (Lateral Entry)",
+total:"₹6,00,000",
+sem:["₹1,50,000","₹90,000","₹90,000","₹90,000","₹90,000","₹90,000"]
+},
+{
+name:"B.A. LL.B / BBA LL.B",
+total:"₹8,50,000",
+sem:["₹2,34,000","₹68,444","₹68,444","₹68,444","₹68,444","₹68,444","₹68,444","₹68,444","₹68,444","₹68,444"]
+}
+];
+
+const container=document.getElementById("fees");
+
+courses.forEach(course=>{
+ let rows=course.sem.map((fee,i)=>
+ `<div class="sem"><span>${i+1}${i===0?"st":i===1?"nd":i===2?"rd":"th"} Semester</span><b>${fee}</b></div>`
+ ).join("");
+
+ container.innerHTML+=`
+ <div class="card">
+ <h3>${course.name}</h3>
+ <div>Total Fee</div>
+ <div class="total">${course.total}</div>
+ <b>Semester-wise Fee</b>
+ ${rows}
+ </div>`;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Courses | Sandip University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #171323;
+    background: #f7f5ff;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #324fcb);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+}
+
+.back {
+    background: white;
+    color: #7255e9;
+    padding: 10px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(45, 25, 100, 0.75),
+        rgba(45, 25, 100, 0.75)
+    ), url("college2.jpeg") center/cover;
+
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #34236b;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid #e1d9ff;
+    border-left: 6px solid #7255e9;
+    border-radius: 20px;
+    padding: 25px;
+    text-decoration: none;
+    color: #171323;
+    box-shadow: 0 4px 15px #00000012;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px #7255e933;
+}
+
+.course-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.course-card h2 {
+    color: #7255e9;
+    font-size: 24px;
+    margin: 5px 0 12px;
+}
+
+.course-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    margin: 0 0 20px;
+}
+
+.explore {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #e1d9ff;
+    color: #7255e9;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer {
+    background: #7255e9;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+@media (max-width: 650px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+}
+.heading {
+    text-align: center;
+    width: 100%;
+    color: #7255e9;
+    font-size: 36px;
+    margin: 30px 0;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 25px;
+}
+
+.course-card {
+    display: block;
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #171323;
+    text-align: center;
+    padding: 15px;
+}
+
+.course-card img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+.course-detail {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 0;
+}
+
+.course-detail img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.course-detail h2 {
+    font-size: 21px;
+    text-align: center;
+    color: #7255e9;
+}
+
+.course-detail p,
+.course-detail li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+
+    <a class="back" href="sandip.html">
+        ← Back
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Explore Courses</h1>
+    <p>Sandip University | Nasik , Maharastra</p>
+</section>
+
+<div class="container">
+
+<h2 class="heading">Academic Programmes</h2>
+
+<div class="course-grid">
+
+    <a href="sandip-engineering.html" class="course-card">
+
+    <img src="college2.jpeg" alt="Engineering">
+
+    <h2>Engineering & Technology</h2>
+
+    <p>CSE, AI & ML, Mechanical and Electrical Engineering.</p>
+
+    <span>Explore Courses →</span>
+
+</a>
+
+    
+</div>
+
+<footer>
+    <strong>NB Vidhya</strong><br>
+    KNOWLEDGE.GUIDANCE.GROWTH
+</footer>
+
+</body>
+</html>
+   

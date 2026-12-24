@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Facilities | ITM University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #4328a0);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand span {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.back {
+    background: white;
+    color: #593cc5;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 350px;
+    background:
+    linear-gradient(rgba(35,15,75,0.55),
+    rgba(35,15,75,0.7)),
+    url("college3.jpeg") center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 25px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 5%;
+}
+
+h2 {
+    color: #593cc5;
+    text-align: center;
+    font-size: 30px;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.09);
+    border-bottom: 5px solid #7255e9;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(114,85,233,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.content {
+    padding: 22px;
+}
+
+.content h3 {
+    color: #593cc5;
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.content p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+footer {
+    background: #4328a0;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 20px;
+}
+
+@media(max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .card img {
+        height: 210px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">
+        NB Vidhya
+        <span>Educational Consultancy</span>
+    </div>
+
+    <a href="itm.html" class="back">
+        ← Back to University
+    </a>
+
+</header>
+
+<section class="hero">
+
+    <h1>Campus Facilities</h1>
+
+    <p>ITM University | Campus Life & Infrastructure</p>
+
+</section>
+
+<main class="container">
+
+    <h2>Explore University Facilities</h2>
+
+    <p class="intro">
+        Explore the academic infrastructure,
+        learning resources and student amenities
+        that support education, practical learning
+        and overall student development.
+    </p>
+
+    <div class="grid">
+
+        <!-- LIBRARY -->
+
+        <div class="card">
+
+            <img src="itm-library.jpg" alt="University Library">
+
+            <div class="content">
+
+                <h3>📚 Central Library</h3>
+
+                <p>
+                    The library supports academic learning
+                    and research through books, journals,
+                    reference materials and digital resources.
+                    Reading spaces help students prepare
+                    for examinations and academic projects.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- LABORATORIES -->
+
+        <div class="card">
+
+            <img src="itm-lab.jpg" alt="University Laboratories">
+
+            <div class="content">
+
+                <h3>🔬 Modern Laboratories</h3>
+
+                <p>
+                    Departmental laboratories provide
+                    practical learning opportunities.
+                    Students can develop technical skills
+                    through experiments, projects and
+                    hands-on academic activities.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- HOSTEL -->
+
+        <div class="card">
+
+            <img src="itm-hostel.jpg" alt="Hostel Accommodation">
+
+            <div class="content">
+
+                <h3>🏠 Hostel Facilities</h3>
+
+                <p>
+                    Residential facilities for students
+                    include hostel accommodation,
+                    dining and recreation spaces.
+                    Room availability and accommodation
+                    options should be confirmed during
+                    the admission process.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SPORTS -->
+
+        <div class="card">
+
+            <img src="itm-sports.jpeg" alt="Sports Facilities">
+
+            <div class="content">
+
+                <h3>🏆 Sports & Recreation</h3>
+
+                <p>
+                    Sports and recreational activities
+                    encourage teamwork, discipline
+                    and student participation.
+                    Indoor and outdoor games support
+                    an active campus lifestyle.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CAFETERIA -->
+
+        <div class="card">
+
+            <img src="itm-canteen.jpg" alt="University Cafeteria">
+
+            <div class="content">
+
+                <h3>🍽️ Cafeteria & Dining</h3>
+
+                <p>
+                    Campus dining spaces provide
+                    convenient places for students
+                    to have meals, take breaks and
+                    interact with classmates
+                    between academic sessions.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CLASSROOMS -->
+
+        <div class="card">
+
+            <img src="itm-classroom.jpg" alt="University Classroom">
+
+            <div class="content">
+
+                <h3>🏫 Classrooms</h3>
+
+                <p>
+                    Academic classrooms support
+                    lectures, presentations, group
+                    discussions and interactive
+                    teaching activities across
+                    different departments.
+                </p>
+
+            </div>
+
+        </div>
+
+        
+
+    </div>
+
+</main>
+
+<footer>
+
+    © NB Vidhya | Educational Consultancy
+
+    <p>KNOWLEDGE.GUIDANCE.GROWTH</p>
+
+</footer>
+
+</body>
+</html>

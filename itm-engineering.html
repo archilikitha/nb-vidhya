@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Engineering & Technology | ITM University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #4328a0);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand span {
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.back {
+    background: white;
+    color: #593cc5;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 320px;
+    background:
+    linear-gradient(rgba(35,15,75,0.55),
+    rgba(35,15,75,0.7)),
+    url("college3.jpeg") center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 25px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 5%;
+}
+
+h2 {
+    color: #593cc5;
+    text-align: center;
+    font-size: 30px;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.09);
+    border-bottom: 5px solid #7255e9;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.content {
+    padding: 25px;
+}
+
+.content h3 {
+    color: #593cc5;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.content p {
+    line-height: 1.8;
+    color: #444;
+}
+
+.content h4 {
+    color: #593cc5;
+    margin-bottom: 8px;
+}
+
+.content ul {
+    padding-left: 20px;
+    line-height: 1.9;
+    color: #444;
+}
+
+.tag {
+    display: inline-block;
+    background: #eee9ff;
+    color: #593cc5;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #4328a0;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .card img {
+        height: 210px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <span>Educational Consultancy</span>
+    </div>
+
+    <a href="itm-courses.html" class="back">
+        ← Back to Courses
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Engineering & Technology</h1>
+    <p>ITM University | Explore Engineering Programs</p>
+</section>
+
+<main class="container">
+
+    <h2>Explore Engineering Branches</h2>
+
+    <p class="intro">
+        Discover engineering disciplines that combine
+        theoretical knowledge, practical learning,
+        technical innovation and professional skills.
+    </p>
+
+    <div class="grid">
+
+        <!-- COMPUTER SCIENCE -->
+
+        <div class="card">
+
+            <img src="itm-cse.jpg"
+                 alt="Computer Science Laboratory">
+
+            <div class="content">
+
+                <span class="tag">B.Tech</span>
+
+                <h3>Computer Science & Engineering</h3>
+
+                <p>
+                    CSE focuses on software development,
+                    programming, computer systems,
+                    databases and modern computing.
+                </p>
+
+                <h4>Subjects</h4>
+
+                <ul>
+                    <li>Programming Languages</li>
+                    <li>Data Structures</li>
+                    <li>Database Management</li>
+                    <li>Operating Systems</li>
+                    <li>Software Engineering</li>
+                </ul>
+
+                <h4>Career Opportunities</h4>
+
+                <ul>
+                    <li>Software Engineer</li>
+                    <li>Web Developer</li>
+                    <li>Data Analyst</li>
+                    <li>Application Developer</li>
+                </ul>
+
+            </div>
+        </div>
+
+        <!-- ARTIFICIAL INTELLIGENCE -->
+
+        <div class="card">
+
+            <img src="itm-aiml.jpeg"
+                 alt="Artificial Intelligence Technology">
+
+            <div class="content">
+
+                <span class="tag">B.Tech</span>
+
+                <h3>Artificial Intelligence & Machine Learning</h3>
+
+                <p>
+                    AIML focuses on intelligent systems,
+                    machine learning algorithms,
+                    data analysis and automation.
+                </p>
+
+                <h4>Subjects</h4>
+
+                <ul>
+                    <li>Artificial Intelligence</li>
+                    <li>Machine Learning</li>
+                    <li>Python Programming</li>
+                    <li>Deep Learning</li>
+                    <li>Data Science</li>
+                </ul>
+
+                <h4>Career Opportunities</h4>
+
+                <ul>
+                    <li>AI Engineer</li>
+                    <li>Machine Learning Engineer</li>
+                    <li>Data Scientist</li>
+                    <li>AI Research Assistant</li>
+                </ul>
+
+            </div>
+        </div>
+
+        <!-- MECHANICAL ENGINEERING -->
+
+        <div class="card">
+
+            <img src="itm-mechanical.jpeg"
+                 alt="Mechanical Engineering Workshop">
+
+            <div class="content">
+
+                <span class="tag">B.Tech</span>
+
+                <h3>Mechanical Engineering</h3>
+
+                <p>
+                    Mechanical Engineering focuses on
+                    machines, manufacturing, mechanical
+                    design and energy systems.
+                </p>
+
+                <h4>Subjects</h4>
+
+                <ul>
+                    <li>Engineering Mechanics</li>
+                    <li>Thermodynamics</li>
+                    <li>Machine Design</li>
+                    <li>Manufacturing Technology</li>
+                    <li>Fluid Mechanics</li>
+                </ul>
+
+                <h4>Career Opportunities</h4>
+
+                <ul>
+                    <li>Mechanical Engineer</li>
+                    <li>Design Engineer</li>
+                    <li>Production Engineer</li>
+                    <li>Automobile Engineer</li>
+                </ul>
+
+            </div>
+        </div>
+
+        <!-- ELECTRICAL ENGINEERING -->
+
+        <div class="card">
+
+            <img src="itm-electrical.jpeg"
+                 alt="Electrical Engineering Laboratory">
+
+            <div class="content">
+
+                <span class="tag">B.Tech</span>
+
+                <h3>Electrical Engineering</h3>
+
+                <p>
+                    Electrical Engineering focuses on
+                    electrical circuits, power systems,
+                    electrical machines and renewable energy.
+                </p>
+
+                <h4>Subjects</h4>
+
+                <ul>
+                    <li>Electrical Circuits</li>
+                    <li>Power Systems</li>
+                    <li>Electrical Machines</li>
+                    <li>Control Systems</li>
+                    <li>Renewable Energy</li>
+                </ul>
+
+                <h4>Career Opportunities</h4>
+
+                <ul>
+                    <li>Electrical Engineer</li>
+                    <li>Power Systems Engineer</li>
+                    <li>Maintenance Engineer</li>
+                    <li>Energy Engineer</li>
+                </ul>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © NB Vidhya | Educational Consultancy
+    <p>KNOWLEDGE.GUIDANCE.GROWTH</p>
+</footer>
+
+</body>
+</html>
