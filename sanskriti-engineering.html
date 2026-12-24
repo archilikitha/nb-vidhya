@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering & Technology | NB Vidhya</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f3ff;
+    color: #241b38;
+}
+
+header {
+    background: linear-gradient(135deg, #7255e9, #4425a5);
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand small {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(35, 15, 85, 0.72),
+        rgba(65, 35, 140, 0.75)
+    ), url("college1.jpeg") center/cover;
+    text-align: center;
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 55px);
+    margin: 12px 0;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.hero a {
+    display: inline-block;
+    background: white;
+    color: #5938c5;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #5938c5;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #625b70;
+    margin-bottom: 30px;
+}
+
+.course {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(72, 45, 140, 0.12);
+    border: 1px solid #e3dafb;
+}
+
+.course img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.content {
+    padding: 25px;
+}
+
+.tag {
+    display: inline-block;
+    background: #eee8ff;
+    color: #5938c5;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #5938c5;
+}
+
+h3 {
+    color: #493185;
+    margin-bottom: 8px;
+}
+
+p, li {
+    line-height: 1.7;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.detail {
+    background: #f5f1ff;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #7255e9;
+}
+
+.detail strong {
+    color: #5938c5;
+    display: block;
+    margin-bottom: 5px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+nav a {
+    background: #7255e9;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+footer {
+    background: #4425a5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    .details {
+        grid-template-columns: 1fr;
+    }
+    .course img {
+        height: 190px;
+    }
+    .content {
+        padding: 18px;
+    }
+}
+/* Professional Course Design */
+
+.course {
+    border-radius: 22px;
+    overflow: hidden;
+    border: none;
+    border-top: 5px solid var(--accent);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.course:hover {
+    transform: translateY(-5px);
+}
+
+.course img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.course h2 {
+    color: var(--accent);
+    font-size: 32px;
+}
+
+.course h3 {
+    color: var(--accent);
+    border-bottom: 2px solid #e8e1fa;
+    padding-bottom: 8px;
+}
+
+.course .tag {
+    background: var(--accent);
+    color: white;
+}
+
+.course .detail {
+    border-left: 5px solid var(--accent);
+}
+
+.course .detail strong {
+    color: var(--accent);
+}
+
+#cse {
+    --accent: #7255e9;
+}
+
+#aiml {
+    --accent: #a52bb5;
+}
+
+#mechanical {
+    --accent: #b65b24;
+}
+
+#electrical {
+    --accent: #a47a00;
+}
+
+#agriculture {
+    --accent: #287a42;
+}
+
+#pharmacy {
+    --accent: #147d92;
+}
+
+#nursing {
+    --accent: #c04478;
+}
+
+#cybersecurity {
+    --accent: #2455ad;
+}
+
+#medical {
+    --accent: #c04464;
+}
+
+#law {
+    --accent: #795037;
+}
+
+@media(max-width:600px) {
+    .course img {
+        height: 210px;
+    }
+
+    .course h2 {
+        font-size: 25px;
+    }
+}
+.course-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 25px;
+}
+
+.course-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.video-side {
+    width: 260px;
+    flex-shrink: 0;
+}
+
+.video-side video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    background: #171323;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(114,85,233,0.3);
+}
+
+@media(max-width: 700px) {
+    .course-layout {
+        flex-direction: column;
+    }
+
+    .video-side {
+        width: 100%;
+        max-width: 260px;
+        margin: auto;
+    }
+}
+.course-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 25px;
+}
+
+.course-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.video-side {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.video-side video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: contain;
+    border-radius: 18px;
+    background: #171323;
+    box-shadow: 0 8px 20px rgba(114,85,233,0.25);
+}
+
+@media (max-width: 700px) {
+    .course-layout {
+        flex-direction: column;
+    }
+
+    .video-side {
+        width: 100%;
+        max-width: 280px;
+        margin: auto;
+    }
+}
+.video-side video {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        NB Vidhya
+        <small>Educational Consultancy</small>
+    </div>
+    <a href="sanskriti-courses.html">← Back to Courses</a>
+</header>
+
+<section class="hero">
+    <h1>Engineering & Technology</h1>
+    <p>Sanskriti University</p>
+    <p>Explore engineering branches, skills and career pathways.</p>
+    <a href="#courses">Explore Branches ↓</a>
+</section>
+
+<main id="courses">
+
+<h2 class="section-title">Explore Engineering Courses</h2>
+<p class="subtitle">Choose your branch and discover your future.</p>
+
+<nav>
+    <a href="#cse">CSE</a>
+    <a href="#aiml">AI & ML</a>
+    <a href="#mechanical">Mechanical</a>
+    <a href="#electrical">Electrical</a>
+    <a href="#agriculture">Agriculture</a>
+    <a href="#pharmacy">Pharmacy</a>
+    <a href="#Nursing">Nursing</a>
+    <a href="#cyber">Cyber Security</a>
+    <a href="medical">Medical</a>
+    <a href="Law">Law</a>
+</nav>
+
+<!-- CSE -->
+
+<section class="course" id="cse">
+<div class="course-layout">
+
+<div class="course-info">
+<div class="content">
+<span class="tag">Computer Science</span>
+<h2>Computer Science Engineering (CSE)</h2>
+
+<h3>Course Overview</h3>
+<p>
+CSE focuses on software development, programming,
+computer systems, databases and modern computing
+technologies. Students develop technical and problem-solving skills.
+</p>
+
+<div class="details">
+<div class="detail">
+<strong>Duration</strong>
+4 Years
+</div>
+<div class="detail">
+<strong>Course Type</strong>
+B.Tech
+</div>
+<div class="detail">
+<strong>Eligibility</strong>
+10+2 with required science subjects, as per university rules.
+</div>
+<div class="detail">
+<strong>Key Skills</strong>
+Programming, logic and software development
+</div>
+</div>
+
+<h3>Major Subjects</h3>
+<ul>
+<li>Programming Languages</li>
+<li>Data Structures and Algorithms</li>
+<li>Database Management Systems</li>
+<li>Operating Systems</li>
+<li>Software Engineering</li>
+<li>Computer Networks</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+<ul>
+<li>Software Developer</li>
+<li>Web Developer</li>
+<li>Data Analyst</li>
+<li>Application Developer</li>
+</ul>
+</div>
+</div>
+
+<div class="video-side">
+    <video controls autoplay muted loop playsinline>
+        <source src="cse.mp4" type="video/mp4">
+    </video>
+</div>
+
+</div>
+</section>
+
+<!-- AI & ML -->
+<section class="course">
+    <div class="course-layout">
+
+        <div class="course-info">
+            <h2>🤖 Artificial Intelligence & Machine Learning</h2>
+
+            <p>
+                Explore B.Tech AI & ML at Sanskriti University.
+                Learn intelligent systems, machine learning,
+                programming and real-world AI applications.
+            </p>
+
+            <h3>Course Highlights</h3>
+            <ul>
+                <li>Artificial Intelligence</li>
+                <li>Machine Learning</li>
+                <li>Deep Learning</li>
+                <li>Python Programming</li>
+                <li>Neural Networks</li>
+            </ul>
+
+            <h3>Career Opportunities</h3>
+            <ul>
+                <li>AI Engineer</li>
+                <li>Machine Learning Engineer</li>
+                <li>Data Scientist</li>
+                <li>AI Developer</li>
+            </ul>
+        </div>
+
+        <div class="video-side">
+            <video controls autoplay muted loop playsinline>
+                <source src="aiml.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+</section>
+
+<!-- MECHANICAL -->
+
+<section class="course" id="mechanical">
+<img src="mechanical.jpeg" alt="Mechanical engineering workshop">
+<div class="content">
+<span class="tag">Mechanical Technology</span>
+<h2>Mechanical Engineering</h2>
+
+<h3>Course Overview</h3>
+<p>
+Mechanical Engineering deals with the design,
+manufacturing and development of machines,
+automobiles, engines and industrial equipment.
+Students learn through engineering theory,
+design and practical applications.
+</p>
+
+<div class="details">
+<div class="detail">
+<strong>Duration</strong>
+4 Years
+</div>
+<div class="detail">
+<strong>Course Type</strong>
+B.Tech
+</div>
+<div class="detail">
+<strong>Eligibility</strong>
+10+2 with required science subjects, as per university rules.
+</div>
+<div class="detail">
+<strong>Key Skills</strong>
+Machine Design, CAD and Manufacturing
+</div>
+</div>
+
+<h3>Major Subjects</h3>
+<ul>
+<li>Engineering Mechanics</li>
+<li>Thermodynamics</li>
+<li>Machine Design</li>
+<li>Manufacturing Technology</li>
+<li>Fluid Mechanics</li>
+<li>Automobile Engineering</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+<ul>
+<li>Mechanical Design Engineer</li>
+<li>Automobile Engineer</li>
+<li>Production Engineer</li>
+<li>Manufacturing Engineer</li>
+</ul>
+</div>
+</section>
+
+<!-- ELECTRICAL -->
+
+<section class="course" id="electrical">
+<img src="electrical.jpeg" alt="Electrical engineering laboratory">
+<div class="content">
+<span class="tag">Electrical Technology</span>
+<h2>Electrical Engineering</h2>
+
+<h3>Course Overview</h3>
+<p>
+Electrical Engineering focuses on electrical
+circuits, power generation, electrical machines,
+control systems and renewable energy technologies.
+Students learn how electrical systems are designed
+and operated.
+</p>
+
+<div class="details">
+<div class="detail">
+<strong>Duration</strong>
+4 Years
+</div>
+<div class="detail">
+<strong>Course Type</strong>
+B.Tech
+</div>
+<div class="detail">
+<strong>Eligibility</strong>
+10+2 with required science subjects, as per university rules.
+</div>
+<div class="detail">
+<strong>Key Skills</strong>
+Electrical Circuits, Power Systems and Automation
+</div>
+</div>
+
+<h3>Major Subjects</h3>
+<ul>
+<li>Electrical Circuit Theory</li>
+<li>Electrical Machines</li>
+<li>Power Systems</li>
+<li>Power Electronics</li>
+<li>Control Systems</li>
+<li>Renewable Energy</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+<ul>
+<li>Electrical Engineer</li>
+<li>Power Systems Engineer</li>
+<li>Automation Engineer</li>
+<li>Renewable Energy Engineer</li>
+</ul>
+</div>
+</section>
+
+<section class="course">
+<div class="content">
+<h2>Admissions Guidance</h2>
+<p>
+For current course availability, eligibility,
+admission requirements and placement packages,
+contact NB Vidhya Educational Consultancy.
+</p>
+</div>
+</section>
+<!-- AGRICULTURE -->
+<!-- AGRICULTURE -->
+
+<section class="course" id="agriculture">
+
+<div class="course-layout">
+
+<div class="course-info">
+
+<span class="tag">Agricultural Sciences</span>
+
+<h2>B.Sc. Agriculture</h2>
+
+<h3>Course Overview</h3>
+
+<p>
+Agriculture focuses on modern farming techniques,
+crop production, soil management and sustainable
+agricultural development. Students gain practical
+knowledge through fieldwork, laboratory experiments
+and agricultural technology.
+</p>
+
+<div class="details">
+
+<div class="detail">
+<strong>Course</strong>
+B.Sc. Agriculture
+</div>
+
+<div class="detail">
+<strong>Duration</strong>
+4 Years
+</div>
+
+<div class="detail">
+<strong>Eligibility</strong>
+10+2 with relevant subjects, as per university rules.
+</div>
+
+<div class="detail">
+<strong>Key Skills</strong>
+Farming, Soil Management and Crop Production
+</div>
+
+</div>
+
+<h3>Major Subjects</h3>
+
+<ul>
+<li>Soil Science</li>
+<li>Crop Production</li>
+<li>Horticulture</li>
+<li>Agricultural Economics</li>
+<li>Plant Pathology</li>
+<li>Agricultural Engineering</li>
+<li>Organic Farming</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+
+<ul>
+<li>Agricultural Officer</li>
+<li>Farm Manager</li>
+<li>Agricultural Researcher</li>
+<li>Horticulture Specialist</li>
+<li>Agri Business Manager</li>
+</ul>
+
+</div>
+
+<div class="video-side">
+
+<video controls autoplay muted loop playsinline>
+<source src="agriculture.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PHARMACY -->
+<section class="course" id="pharmacy">
+<img src="pharmacy.jpeg" alt="Pharmacy laboratory">
+<div class="content">
+<span class="tag">Pharmaceutical Sciences</span>
+<h2>Pharmacy</h2>
+
+<h3>Course Overview</h3>
+<p>Study medicines, pharmaceutical manufacturing,
+drug formulations and healthcare applications.</p>
+
+<div class="details">
+<div class="detail"><strong>Course</strong>B.Pharm</div>
+<div class="detail"><strong>Duration</strong>4 Years</div>
+</div>
+
+<h3>Major Subjects</h3>
+<ul>
+<li>Pharmaceutical Chemistry</li>
+<li>Pharmacology</li>
+<li>Pharmaceutics</li>
+<li>Pharmacognosy</li>
+<li>Clinical Pharmacy</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+<ul>
+<li>Pharmacist</li>
+<li>Drug Safety Associate</li>
+<li>Quality Control Analyst</li>
+</ul>
+</div>
+</section>
+
+<!-- NURSING -->
+<section class="course" id="nursing">
+<img src="nursing.jpeg" alt="Nursing training laboratory">
+<div class="content">
+<span class="tag">Healthcare Sciences</span>
+<h2>Nursing</h2>
+
+<h3>Course Overview</h3>
+<p>Develop patient care, clinical knowledge,
+healthcare communication and nursing skills.</p>
+
+<div class="details">
+<div class="detail"><strong>Course</strong>B.Sc. Nursing</div>
+<div class="detail"><strong>Duration</strong>4 Years</div>
+</div>
+
+<h3>Major Subjects</h3>
+<ul>
+<li>Anatomy and Physiology</li>
+<li>Medical Surgical Nursing</li>
+<li>Community Health Nursing</li>
+<li>Child Health Nursing</li>
+<li>Mental Health Nursing</li>
+</ul>
+
+<h3>Career Opportunities</h3>
+<ul>
+<li>Staff Nurse</li>
+<li>Clinical Nurse</li>
+<li>Community Health Nurse</li>
+</ul>
+</div>
+</section>
+<!-- CYBER SECURITY -->
+<section class="course">
+
+    <div class="course-layout">
+
+        <div class="course-info">
+
+            <h2>🛡️ Cyber Security</h2>
+
+            <p>
+                Explore B.Tech Cyber Security at
+                Sanskriti University, in collaboration
+                with CyberDojo. This course focuses
+                on digital protection and information
+                security.
+            </p>
+
+            <h3>Course Highlights</h3>
+
+            <ul>
+                <li>Information Security</li>
+                <li>Network Security</li>
+                <li>Digital Forensics</li>
+                <li>Cloud Security</li>
+                <li>Cyber Defence</li>
+            </ul>
+
+            <h3>Career Opportunities</h3>
+
+            <ul>
+                <li>Cyber Security Engineer</li>
+                <li>Security Analyst</li>
+                <li>Digital Forensics Analyst</li>
+                <li>Cloud Security Engineer</li>
+                <li>Security Consultant</li>
+            </ul>
+
+        </div>
+
+        <div class="video-side">
+
+            <video controls autoplay muted loop playsinline>
+                <source src="cyber.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LAW -->
+<section class="course">
+
+    <div class="course-layout">
+
+        <div class="course-info">
+            <h2>⚖️ Law</h2>
+
+            <p>
+                Explore the field of law and develop
+                knowledge of legal systems, justice,
+                constitutional rights and legal practices.
+            </p>
+
+            <h3>Career Opportunities</h3>
+
+            <ul>
+                <li>Advocate</li>
+                <li>Legal Advisor</li>
+                <li>Corporate Lawyer</li>
+                <li>Legal Consultant</li>
+            </ul>
+        </div>
+
+        <div class="video-side">
+            <video autoplay muted loop playsinline controls>
+                <source src="law.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+</section>
+</main>
+
+<footer>
+<strong>NB Vidhya</strong>
+<p>Educational Consultancy</p>
+<p>KNOWLEDGE.GUIDANCE.GROWTH</p>
+</footer>
+
+</body>
+</html>
