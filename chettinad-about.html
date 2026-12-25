@@ -21,7 +21,7 @@ body{
     linear-gradient(
     rgba(255,255,255,0.80),
     rgba(255,255,255,0.90)),
-    url("college4.jpeg");
+    url("background4.jpg");
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
@@ -182,7 +182,130 @@ footer{
         font-size:25px;
     }
 }
+<div class="video-box">
+    <video controls playsinline>
+        <source src="chettinad-campus.mp4" type="video/mp4">
+    </video>
+</div>
 
+<style>
+.video-box {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 6px;
+    background: linear-gradient(135deg, #7255e9, #bcaaff);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(114, 85, 233, 0.25);
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+</style>
+
+</style>
+<style>
+.video-box {
+    width: 75%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 15px;
+    background: linear-gradient(135deg, #7255e9, #d9ceff);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(114,85,233,0.3);
+}
+
+.video-box video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+    .video-box {
+        width: 95%;
+    }
+}
+.overview-section {
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 1200px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.overview-section h2 {
+    color: #7255e9;
+    margin-bottom: 20px;
+}
+
+.overview-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.overview-text h3 {
+    color: #171323;
+    font-size: 23px;
+}
+
+.overview-text p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.overview-video {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.overview-video video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+}
+
+@media (max-width: 768px) {
+    .overview-container {
+        grid-template-columns: 1fr;
+    }
+}
+.overview-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.overview-text {
+    flex: 1;
+}
+
+.overview-video {
+    width: 280px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.overview-video video {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
 </style>
 </head>
 
@@ -198,30 +321,41 @@ footer{
     <p>Chettinad Academy of Research and Education (CARE)</p>
 </section>
 
-<div class="container">
+<section class="overview-section">
 
-    <img src="college4.jpeg"
-    class="main-photo"
-    alt="Chettinad University Campus">
+    <h2>University Overview</h2>
 
-    <div class="info">
-        <h2>🏫 University Overview</h2>
+    <div class="overview-container">
 
-        <p>
-        Chettinad Academy of Research and Education (CARE)
-        is a deemed-to-be university located in Tamil Nadu.
-        It received deemed university status in 2008.
-        The university focuses on higher education,
-        professional training and research across multiple
-        academic disciplines.
-        </p>
+        <div class="overview-text">
+            <h3>About Chettinad University</h3>
 
-        <p>
-        CARE offers educational programmes in medicine,
-        nursing, allied health sciences, pharmacy,
-        physiotherapy, architecture, commerce and law.
-        </p>
+            <p>
+                Chettinad Academy of Research and Education
+                is a university located in Tamil Nadu.
+                It offers education in various fields
+                with a focus on practical learning,
+                research and student development.
+            </p>
+
+            <p>
+                The university provides students with
+                academic facilities, laboratories,
+                libraries and opportunities to develop
+                their professional skills.
+            </p>
+        </div>
+
+        <div class="overview-video">
+            <video controls playsinline preload="metadata">
+                <source src="chettinad-campus.mp4"
+                        type="video/mp4">
+            </video>
+        </div>
+
     </div>
+
+</section>
 
     <div class="stats-grid">
 

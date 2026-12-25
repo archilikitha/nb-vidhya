@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Sandip University</title>
+
+<title>Contacts - Sandip University | NB Vidhya</title>
 
 <style>
 * {
@@ -14,60 +14,48 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f7f5ff;
-    color: #171323;
+    background: linear-gradient(
+        rgba(255,255,255,0.75),
+        rgba(255,255,255,0.75)
+    ), url("background1.jpeg") center / cover no-repeat fixed;
+    color: #241B3D;
 }
 
 header {
-    background: linear-gradient(135deg, #7255e9, #324fcb);
+    background: linear-gradient(135deg, #7255e9, #512da8);
     color: white;
     text-align: center;
-    padding: 35px 20px;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 34px;
+    padding: 25px;
 }
 
 .container {
+    width: 85%;
     max-width: 1100px;
     margin: auto;
-    padding: 30px 20px;
+    padding: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border-left: 6px solid #7255e9;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
 
 h2 {
-    text-align: center;
     color: #7255e9;
 }
 
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-.card {
-    background: white;
-    border-radius: 20px;
-    padding: 25px;
-    border-left: 6px solid #7255e9;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-}
-
-.card h3 {
-    color: #7255e9;
-    margin-top: 0;
-}
-
-.card p {
-    line-height: 1.7;
+p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 a {
     color: #7255e9;
     text-decoration: none;
-    overflow-wrap: anywhere;
 }
 
 a:hover {
@@ -78,27 +66,8 @@ a:hover {
     display: inline-block;
     background: #7255e9;
     color: white;
-    padding: 12px 25px;
-    border-radius: 25px;
-    margin-top: 25px;
-}
-
-footer {
-    background: #7255e9;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-}
-
-@media (max-width: 600px) {
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
-    header h1 {
-        font-size: 26px;
-    }
+    padding: 12px 20px;
+    border-radius: 8px;
 }
 </style>
 </head>
@@ -106,90 +75,62 @@ footer {
 <body>
 
 <header>
-    <h1>📞 Contact Us</h1>
-    <p>Sandip University, Nashik</p>
+    <h1>📇 Contact Details</h1>
+    <p>Sandip University</p>
 </header>
 
 <div class="container">
 
-    <h2>University Contact Details</h2>
-
-    <div class="contact-grid">
-
-        <div class="card">
-            <h3>📍 University Address</h3>
-            <p>
-                Sandip University,<br>
-                Mahiravani, Trimbak Road,<br>
-                Nashik, Maharashtra – 422213,<br>
-                India.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>📱 Admission Helpline</h3>
-            <p>
-                <a href="tel:18002122714">
-                    1800-212-2714
-                </a>
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>☎️ General Contact</h3>
-            <p>
-                <a href="tel:+919545453092">
-                    +91 9545453092
-                </a>
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>📧 Email Address</h3>
-            <p>
-                <a href="mailto:info@sandipuniversity.edu.in">
-                    info@sandipuniversity.edu.in
-                </a>
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🌐 Official Website</h3>
-            <p>
-                <a href="https://www.sandipuniversity.edu.in"
-                   target="_blank">
-                    www.sandipuniversity.edu.in
-                </a>
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🎓 Student Grievance</h3>
-            <p>
-                Phone:
-                <a href="tel:+919657720340">
-                    +91 9657720340
-                </a>
-            </p>
-            <p>
-                Email:
-                <a href="mailto:student.grievance@sandipuniversity.edu.in">
-                    student.grievance@sandipuniversity.edu.in
-                </a>
-            </p>
-        </div>
-
+    <div class="box">
+        <h2>📍 University Address</h2>
+        <p>Sandip University</p>
+        <p>
+            Mahiravani, Trimbak Road,<br>
+            Nashik, Maharashtra - 422213,<br>
+            India.
+        </p>
     </div>
 
-    <a class="back" href="sandip.html">
+    <div class="box">
+        <h2>☎️ Phone Number</h2>
+
+        <p>
+            <a href="tel:+916304032418">
+                6304032418
+            </a>
+        </p>
+
+        <p>
+            <a href="tel:+919390930911">
+                9390930911
+            </a>
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>📧 Email</h2>
+
+        <p>
+            <a href="mailto:info@sandipuniversity.edu.in">
+                info@sandipuniversity.edu.in
+            </a>
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>🌐 Official Website</h2>
+
+        <a href="https://www.sandipuniversity.edu.in/"
+           target="_blank" rel="noopener">
+            Visit University Website →
+        </a>
+    </div>
+
+    <a href="sandip.html" class="back">
         ← Back to University
     </a>
 
 </div>
-
-<footer>
-    NB Vidhya | Educational Consultancy
-</footer>
 
 </body>
 </html>

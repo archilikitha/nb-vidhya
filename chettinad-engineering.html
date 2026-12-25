@@ -2,127 +2,112 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
 <title>Engineering | Chettinad University</title>
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    font-family:Arial, sans-serif;
-    color:#171323;
-    background:
-    linear-gradient(rgba(255,255,255,0.85),
-    rgba(255,255,255,0.92)),
-    url("college4.jpeg");
-    background-size:cover;
-    background-position:center;
-    background-attachment:fixed;
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5ff;
+    color: #171323;
 }
 
-header{
-    background:linear-gradient(135deg,#7255e9,#4328a0);
-    color:white;
-    text-align:center;
-    padding:25px;
+header {
+    background: linear-gradient(
+        135deg, #7255e9, #4931b5
+    );
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
 }
 
-header h1{
-    font-size:34px;
-    margin-bottom:8px;
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
 }
 
-.hero{
-    text-align:center;
-    padding:35px 15px;
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
 }
 
-.hero h2{
-    color:#4328a0;
-    font-size:32px;
-    margin-bottom:10px;
+.back {
+    display: inline-block;
+    background: #7255e9;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 25px;
 }
 
-.container{
-    width:90%;
-    max-width:1100px;
-    margin:auto;
+h2 {
+    text-align: center;
+    color: #7255e9;
+    margin-bottom: 25px;
 }
 
-.info{
-    background:white;
-    border-left:6px solid #7255e9;
-    border-radius:20px;
-    padding:25px;
-    margin-bottom:20px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+.courses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
-.info h2{
-    color:#4328a0;
-    margin-bottom:15px;
-    font-size:24px;
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000018;
+    border-bottom: 5px solid #7255e9;
+    transition: 0.3s;
 }
 
-.info p{
-    font-size:17px;
-    line-height:1.8;
+.card:hover {
+    transform: translateY(-5px);
 }
 
-.info ul{
-    padding-left:22px;
-    line-height:1.9;
-    font-size:17px;
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
 }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
+.details {
+    padding: 20px;
 }
 
-.back{
-    text-align:center;
-    margin:30px 0;
+.details h3 {
+    color: #7255e9;
+    font-size: 23px;
+    margin-bottom: 10px;
 }
 
-.back a{
-    display:inline-block;
-    background:#7255e9;
-    color:white;
-    padding:14px 25px;
-    border-radius:10px;
-    text-decoration:none;
-    font-weight:bold;
+.details p {
+    line-height: 1.6;
+    margin-bottom: 10px;
 }
 
-.back a:hover{
-    background:#4328a0;
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #7255e9;
+    color: white;
+    margin-top: 30px;
 }
 
-footer{
-    background:#4328a0;
-    color:white;
-    text-align:center;
-    padding:20px;
-}
-
-@media(max-width:600px){
-    .grid{
-        grid-template-columns:1fr;
-    }
-
-    header h1{
-        font-size:25px;
-    }
-
-    .hero h2{
-        font-size:25px;
+@media(max-width: 650px) {
+    .courses {
+        grid-template-columns: 1fr;
     }
 }
 </style>
@@ -132,182 +117,69 @@ footer{
 
 <header>
     <h1>Chettinad University</h1>
-    <p>NB Vidhya | Educational Consultancy</p>
+    <p>Engineering & Technology</p>
 </header>
-
-<section class="hero">
-    <h2>⚙️ Engineering & Technology</h2>
-    <p>Chettinad Institute of Technology – Manamai Campus</p>
-</section>
 
 <div class="container">
 
-    <div class="info">
-        <h2>📖 Department Overview</h2>
-        <p>
-        The Engineering and Technology department offers
-        undergraduate programmes focused on technical
-        knowledge, practical learning, innovation and
-        problem-solving.
-        </p>
+<a class="back" href="chettinad.html">
+    ← Back to University
+</a>
+
+<h2>Engineering Courses</h2>
+
+<div class="courses">
+
+<div class="card">
+    <img src="chettinad-mbbs.jpg" alt="MBBS">
+    <div class="details">
+        <h3>MBBS</h3>
+        <p>Study human anatomy, medical sciences
+        and patient care through clinical training.</p>
+        <p><b>Duration:</b> 5.5 Years</p>
     </div>
+</div>
 
-    <div class="grid">
-
-        <div class="info">
-            <h2>💻 Computer Science & Engineering</h2>
-            <p>
-            <b>Course:</b> B.Tech CSE<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Programming Languages</li>
-                <li>Data Structures</li>
-                <li>Database Management</li>
-                <li>Software Development</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>🤖 CSE – AI & ML</h2>
-            <p>
-            <b>Course:</b> B.Tech CSE (AI & ML)<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Artificial Intelligence</li>
-                <li>Machine Learning</li>
-                <li>Neural Networks</li>
-                <li>Deep Learning</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>📡 Electronics & Communication</h2>
-            <p>
-            <b>Course:</b> B.Tech ECE<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Electronic Circuits</li>
-                <li>Communication Systems</li>
-                <li>Signal Processing</li>
-                <li>Embedded Systems</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>🧑‍💻 Software Engineering</h2>
-            <p>
-            <b>Course:</b> B.Tech Software Engineering<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Software Design</li>
-                <li>Application Development</li>
-                <li>Software Testing</li>
-                <li>Project Management</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>📊 Artificial Intelligence & Data Science</h2>
-            <p>
-            <b>Course:</b> B.Tech AI & DS<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Data Analytics</li>
-                <li>Artificial Intelligence</li>
-                <li>Predictive Analytics</li>
-                <li>Data Visualization</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>🔌 ECE – VLSI Design</h2>
-            <p>
-            <b>Course:</b> B.Tech ECE (VLSI)<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Digital Electronics</li>
-                <li>Semiconductor Technology</li>
-                <li>Chip Design</li>
-                <li>VLSI Technology</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>🛡️ Cyber Security</h2>
-            <p>
-            <b>Course:</b> B.Tech Cyber Security<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Information Security</li>
-                <li>Digital Forensics</li>
-                <li>Security Management</li>
-                <li>Cyber Law</li>
-            </ul>
-        </div>
-
-        <div class="info">
-            <h2>🤖 Robotics & AI</h2>
-            <p>
-            <b>Course:</b> B.Tech Robotics & AI<br>
-            <b>Duration:</b> 4 Years<br>
-            <b>Level:</b> Undergraduate
-            </p>
-            <ul>
-                <li>Robotics</li>
-                <li>Automation</li>
-                <li>Artificial Intelligence</li>
-                <li>Intelligent Systems</li>
-            </ul>
-        </div>
-
+<div class="card">
+    <img src="chettinad-aiml.jpg" alt="AI ML">
+    <div class="details">
+        <h3>B.Tech CSE (AI & ML)</h3>
+        <p>Explore artificial intelligence and
+        machine learning. Learn to develop
+        intelligent computer systems.</p>
+        <p><b>Duration:</b> 4 Years</p>
     </div>
+</div>
 
-    <div class="info">
-        <h2>📝 Eligibility</h2>
-        <p>
-        Students must complete 10+2 with Physics,
-        Chemistry and Mathematics from a recognised
-        board. Confirm the current admission requirements
-        with the university.
-        </p>
+<div class="card">
+    <img src="chettinad-ece.jpeg" alt="ECE">
+    <div class="details">
+        <h3>B.Tech ECE</h3>
+        <p>Study electronics, communication
+        systems and circuit design. Learn
+        modern electronic technologies.</p>
+        <p><b>Duration:</b> 4 Years</p>
     </div>
+</div>
 
-    <div class="info">
-        <h2>💼 Career Opportunities</h2>
-        <ul>
-            <li>Software Developer</li>
-            <li>AI Engineer</li>
-            <li>Data Analyst</li>
-            <li>Electronics Engineer</li>
-            <li>Robotics Engineer</li>
-            <li>VLSI Design Engineer</li>
-        </ul>
+<div class="card">
+    <img src="chettinad-aids.jpg" alt="AI Data Science">
+    <div class="details">
+        <h3>B.Tech AI & Data Science</h3>
+        <p>Learn data analysis, machine learning
+        and predictive modelling. Understand
+        how data supports smart decisions.</p>
+        <p><b>Duration:</b> 4 Years</p>
     </div>
+</div>
 
-    <div class="back">
-        <a href="chettinad-courses.html">
-            ← Back to Courses
-        </a>
-    </div>
-
+</div>
 </div>
 
 <footer>
-    NB Vidhya | KNOWLEDGE.GUIDANCE.GROWTH
+    NB Vidhya | Educational Consultancy
+    <br>
+    KNOWLEDGE.GUIDANCE.GROWTH
 </footer>
 
 </body>

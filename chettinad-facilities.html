@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,9 +98,8 @@ header {
 .facility-card {
     background: white;
     border: 1px solid #e1d9ff;
-    border-left: 6px solid #7255e9;
     border-radius: 20px;
-    padding: 25px;
+    overflow: hidden;
     box-shadow: 0 4px 15px #00000012;
     transition: 0.3s;
 }
@@ -111,16 +109,29 @@ header {
     box-shadow: 0 8px 22px #7255e933;
 }
 
-.facility-card h2 {
-    color: #7255e9;
-    font-size: 24px;
-    margin-top: 0;
+.facility-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
 }
 
-.facility-card p {
+.details {
+    padding: 22px;
+    border-left: 6px solid #7255e9;
+}
+
+.details h2 {
+    color: #7255e9;
+    font-size: 24px;
+    margin: 0 0 12px;
+}
+
+.details p {
     font-size: 16px;
     line-height: 1.7;
     color: #444;
+    margin: 0;
 }
 
 footer {
@@ -181,149 +192,118 @@ footer {
 
 <div class="facility-grid">
 
-    <div class="facility-card">
+<!-- 1. Central Library -->
+
+<div class="facility-card">
+    <img src="chettinad-library.jpeg" alt="Central Library">
+    <div class="details">
         <h2>📚 Central Library</h2>
         <p>
             A well-equipped library with textbooks,
-            reference materials, journals, e-books
-            and digital learning resources.
+            journals, reference books and digital
+            learning resources for students.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
+<!-- 2. Laboratories -->
+
+<div class="facility-card">
+    <img src="chettinad-lab.jpeg" alt="Laboratories">
+    <div class="details">
         <h2>🔬 Laboratories</h2>
         <p>
-            Practical laboratories equipped for
-            hands-on learning across medical,
-            nursing and allied health sciences.
+            Practical laboratories that support
+            hands-on learning, scientific experiments
+            and research activities.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
+<!-- 3. Smart Classrooms -->
+
+<div class="facility-card">
+    <img src="chettinad-classroom.jpeg" alt="Smart Classrooms">
+    <div class="details">
         <h2>🏫 Smart Classrooms</h2>
         <p>
-            Air-conditioned lecture halls with
-            multimedia and audio-visual learning
-            facilities.
+            Modern classrooms with multimedia
+            and audio-visual learning facilities
+            for interactive education.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
+<!-- 4. Hostel -->
+
+<div class="facility-card">
+    <img src="chettinad-hostel.jpg" alt="Hostel Facilities">
+    <div class="details">
         <h2>🏠 Hostel Facilities</h2>
         <p>
-            Separate hostels for boys and girls
-            with Wi-Fi, dining and different
-            room accommodation options.
+            Residential accommodation for students
+            with dining and other essential
+            daily living facilities.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
-        <h2>🏥 Hospital Facilities</h2>
-        <p>
-            An on-campus hospital supports
-            student healthcare and clinical
-            learning opportunities.
-        </p>
-    </div>
 
-    <div class="facility-card">
+<!-- 6. Sports -->
+
+<div class="facility-card">
+    <img src="chettinad-sports.jpg" alt="Sports Facilities">
+    <div class="details">
         <h2>🏏 Sports Facilities</h2>
         <p>
-            Cricket, football, basketball,
-            tennis, badminton and indoor
-            games facilities.
+            Sports and recreational facilities
+            encourage students to participate
+            in physical activities and games.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
+<!-- 7. Swimming Pool -->
+
+<div class="facility-card">
+    <img src="chettinad-swimmingpool.jpg" alt="Swimming Pool">
+    <div class="details">
         <h2>🏊 Swimming Pool</h2>
         <p>
-            A swimming pool is available
-            in the boys' hostel campus
-            with supervised access.
+            Swimming facilities support student
+            recreation, fitness and physical
+            development.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
-        <h2>🍽️ Food Court</h2>
-        <p>
-            Campus food courts offer
-            different cuisines, refreshments
-            and dining options.
-        </p>
-    </div>
+<!-- 9. Gym -->
 
-    <div class="facility-card">
-        <h2>🚌 Transport</h2>
-        <p>
-            Bus transportation for day scholars
-            and battery-operated vehicles
-            for campus mobility.
-        </p>
-    </div>
-
-    <div class="facility-card">
-        <h2>📶 Wi-Fi Campus</h2>
-        <p>
-            Campus-wide internet connectivity
-            and online learning resources
-            for students.
-        </p>
-    </div>
-
-    <div class="facility-card">
+<div class="facility-card">
+    <img src="chettinad-gym.jpeg" alt="Gym and Fitness">
+    <div class="details">
         <h2>🏋️ Gym & Fitness</h2>
         <p>
-            Gymnasium and fitness facilities
-            are available to support student
-            health and recreation.
+            Fitness facilities help students
+            maintain physical health and
+            support an active lifestyle.
         </p>
     </div>
+</div>
 
-    <div class="facility-card">
-        <h2>🛡️ Campus Security</h2>
-        <p>
-            CCTV monitoring, controlled
-            entry points and campus
-            security arrangements.
-        </p>
-    </div>
+<!-- 10. Auditorium -->
 
-    <div class="facility-card">
-        <h2>🔬 Research Centre</h2>
-        <p>
-            Research laboratories and
-            departmental research facilities
-            for students and faculty.
-        </p>
-    </div>
-
-    <div class="facility-card">
+<div class="facility-card">
+    <img src="chettinad-auditorium.jpeg" alt="Auditorium">
+    <div class="details">
         <h2>🏛️ Auditorium</h2>
         <p>
-            Convention halls and auditoriums
+            Auditorium facilities are used
             for seminars, conferences,
             cultural events and workshops.
         </p>
     </div>
-
-    <div class="facility-card">
-        <h2>🏧 Banking Facilities</h2>
-        <p>
-            Bank extension counters and
-            ATM facilities are available
-            within the campus.
-        </p>
-    </div>
-
-    <div class="facility-card">
-        <h2>🌳 Green Campus</h2>
-        <p>
-            A green campus environment
-            with sustainable practices,
-            bicycles and vehicle-free zones.
-        </p>
-    </div>
+</div>
 
 </div>
 </div>
